@@ -1,0 +1,12 @@
+CR012|Burglary|Zone Y|2025-05-10|Jewelry store break-in|OFF002|CRIM002|Glass cutter used on window
+CR011|Vandalism|Zone A|2025-05-05|Graffiti on town hall|Unassigned|CRIM006|Spray paint cans found nearby
+CR010|Embezzlement|Zone Y|2025-05-01|Funds diverted to shell company|OFF001|CRIM001|Internal audit revealed discrepancies
+CR009|Shoplifting|Zone M|2025-04-12|Stole expensive perfume|Unassigned||Camera footage shows a female suspect
+CR008|Homicide|Zone M|2025-04-10|Victim found in cabin|OFF010||Passenger list is under review
+CR007|Arson|Zone M|2025-04-01|Warehouse fire started by accelerant|OFF005|CRIM008|Security guard saw a hooded figure
+CR006|Public Intoxication|Zone F|2025-03-17|Disorderly conduct outside bar|Unassigned|CRIM006|Singing loudly at 3am
+CR005|Street Racing|Zone C|2025-03-05|High speed chase exceeding 120mph|OFF004|CRIM005|Tire marks match custom tread
+CR004|Drug Trafficking|Zone C|2025-02-14|Meth lab discovered in basement|Unassigned|CRIM004|Smell of chemicals reported by neighbors
+CR003|Art Heist|Zone A|2025-02-01|Van Gogh painting stolen|OFF002|CRIM003|Suspect wore night vision goggles
+CR002|Cyber Attack|Zone A|2025-01-15|DDoS attack on Government Server|OFF003|CRIM002|IP traced to internet cafe
+CR001|Bank Robbery|Zone A|2025-01-10|Armed robbery at City Bank|OFF001|CRIM001,CRIM002|Getaway car was a black sedan,Suspect wore a mask,bleh bleh

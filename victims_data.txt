@@ -1,0 +1,10 @@
+City Bank Manager|555-BANK|CR001
+Dept of Defense|555-GOVT|CR002
+Museum Curator|555-ARTS|CR003
+Jesse Pinkman|555-YO|CR004
+Highway Patrol Officer|555-COPS|CR005
+Moe Szyslak|555-BEER|CR006
+Warehouse Owner|555-FIRE|CR007
+Mr. Ratchett|Deceased|CR008
+Sephora Manager|555-MALL|CR009
+Stark Industries|555-IRON|CR010

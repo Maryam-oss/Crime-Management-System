@@ -1,0 +1,9 @@
+CR001|OFF001|Suspect has a history of targeting banks with similar layouts.
+CR001|OFF002|Ballistics match a weapon used in a 2023 heist.
+CR002|OFF003|The code structure resembles 'fsociety' malware signatures.
+CR003|OFF003|The Cat Burglar usually leaves a calling card. None found here.
+CR004|OFF005|Lab is highly sophisticated. Not a street level operation.
+CR005|OFF001|Vehicle registration comes back to a shell company.
+CR008|OFF003|The victim was stabbed 12 times. It feels personal.
+CR008|OFF003|Everyone on the train had a motive. This is complex.
+CR010|OFF004|Financial records were deleted just minutes before the raid.

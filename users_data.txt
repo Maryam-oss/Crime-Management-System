@@ -1,0 +1,9 @@
+admin|admin123|0
+officer|officer123|1
+public||2
+OFF001|pass123|1
+OFF002|pass123|1
+OFF003|pass123|1
+OFF004|pass123|1
+OFF005|pass123|1
+OFF010|pass123|1

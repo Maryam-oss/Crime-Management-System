@@ -1,0 +1,8 @@
+CRIM001|Victor 'The Shadow' Von Doom|45|CR001,CR010
+CRIM002|Elliot Alderson|28|CR002,CR001
+CRIM003|Selina Kyle|30|CR003
+CRIM004|Walter White|52|CR004
+CRIM005|Dominic Toretto|35|CR005
+CRIM006|Barney Gumble|40|CR006
+CRIM007|Hannibal Lecter|50|
+CRIM008|Firebug Frank|22|CR007

@@ -1,0 +1,11 @@
+EV001|Physical|9mm Pistol with serial filed off|CR001
+EV002|Forensic|Partial fingerprint on vault handle|CR001
+EV003|Digital|Server access logs from IP 192.168.x.x|CR002
+EV004|Physical|Glass cutter tool left at scene|CR003
+EV005|Chemical|Blue crystal substance (99% pure)|CR004
+EV006|Video|Dashcam footage of the race|CR005
+EV007|Witness|Bartender statement regarding aggression|CR006
+EV008|Physical|Empty can of kerosene|CR007
+EV009|Forensic|DNA hair sample found on victim|CR008
+EV010|Video|CCTV footage of perfume section|CR009
+EV011|Document|Forged accounting ledgers|CR010

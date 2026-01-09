@@ -1,0 +1,6 @@
+CR001|Closed
+CR002|Under Investigation
+CR003|Open
+CR004|Closed
+CR005|Under Investigation
+CR006|Open

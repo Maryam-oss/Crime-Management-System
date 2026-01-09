@@ -1,0 +1,3 @@
+g++ crime_management.cpp -o crime_system
+
+.\crime_system
